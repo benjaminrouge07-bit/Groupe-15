@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Rencontre d'autres étudiants à Tarbes : événements, lieux et forum.">
+  <link rel="icon" href="data:,">
+  <title>Carte · Lien Étudiants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="haut">
+    <nav aria-label="Navigation"><a href="index.html">Accueil</a><a href="evenements.html">Événements</a><a href="carte.html" aria-current="page">Carte</a><a href="forum.html">Forum</a><a href="apropos.html">À propos</a><a href="compte.html">Compte</a></nav>
+  </header>
+  <main>
+    <section class="bloc">
+      <h1>Carte</h1>
+      <div class="filtrable">
+        <span class="cible" id="f-tout"></span><span class="cible" id="f-cafe"></span><span class="cible" id="f-nature"></span><span class="cible" id="f-culture"></span><span class="cible" id="f-sport"></span><span class="cible" id="f-study"></span><nav class="filtres" aria-label="Catégories"><a href="#f-tout">Tout</a><a href="#f-cafe">Cafés</a><a href="#f-nature">Nature</a><a href="#f-culture">Culture</a><a href="#f-sport">Sport</a><a href="#f-study">Études</a></nav>
+        <iframe title="Carte de Tarbes" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.03%2C43.212%2C0.115%2C43.262&amp;layer=mapnik" loading="lazy"></iframe>
+        <ul class="lieux">
+          <li class="item cat-cafe"><h3>Café Pyrénées</h3><p>Cafés</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2339&amp;mlon=0.0712#map=17/43.2339/0.0712">Voir sur la carte</a></li>
+          <li class="item cat-nature"><h3>Le parc du centre</h3><p>Nature</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.231&amp;mlon=0.0745#map=17/43.231/0.0745">Voir sur la carte</a></li>
+          <li class="item cat-study"><h3>Médiathèque</h3><p>Études</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2352&amp;mlon=0.0795#map=17/43.2352/0.0795">Voir sur la carte</a></li>
+          <li class="item cat-sport"><h3>Salle d&#x27;escalade</h3><p>Sport</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2285&amp;mlon=0.084#map=17/43.2285/0.084">Voir sur la carte</a></li>
+          <li class="item cat-culture"><h3>Cinéma CGR</h3><p>Culture</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2411&amp;mlon=0.0788#map=17/43.2411/0.0788">Voir sur la carte</a></li>
+          <li class="item cat-sport"><h3>Terrain de foot</h3><p>Sport</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.226&amp;mlon=0.069#map=17/43.226/0.069">Voir sur la carte</a></li>
+          <li class="item cat-cafe"><h3>Café-jeux</h3><p>Cafés</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2345&amp;mlon=0.082#map=17/43.2345/0.082">Voir sur la carte</a></li>
+          <li class="item cat-nature"><h3>Point de vue sur les Pyrénées</h3><p>Nature</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2395&amp;mlon=0.085#map=17/43.2395/0.085">Voir sur la carte</a></li>
+          <li class="item cat-culture"><h3>Le Parvis, scène nationale</h3><p>Culture</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2393&amp;mlon=0.0136#map=17/43.2393/0.0136">Voir sur la carte</a></li>
+          <li class="item cat-culture"><h3>CUBE TV, La Roue</h3><p>Culture</p><a class="lien" href="https://www.openstreetmap.org/?mlat=43.2428&amp;mlon=0.0783#map=17/43.2428/0.0783">Voir sur la carte</a></li>
+        </ul>
+      </div>
+      <p class="petit">Certains lieux sont inventés pour la démo.</p>
+    </section>
+  </main>
+  <footer class="bas">
+    <p>Démo, données fictives · 18 ans et plus</p>
+    <a href="legal.html">Mentions et confidentialité</a>
+  </footer>
+</body>
+</html>

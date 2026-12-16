@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Rencontre d'autres étudiants à Tarbes : événements, lieux et forum.">
+  <link rel="icon" href="data:,">
+  <title>Compte · Lien Étudiants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="haut">
+    <nav aria-label="Navigation"><a href="index.html">Accueil</a><a href="evenements.html">Événements</a><a href="carte.html">Carte</a><a href="forum.html">Forum</a><a href="apropos.html">À propos</a><a href="compte.html" aria-current="page">Compte</a></nav>
+  </header>
+  <main>
+    <section class="bloc etroit">
+      <div class="merci" id="merci">
+        <h1>Merci, c'est noté</h1>
+        <p>Rien n'a été envoyé : c'est une démo.</p>
+        <a class="btn" href="compte.html">Recommencer</a>
+      </div>
+      <form action="#merci">
+        <h1>Créer un compte</h1>
+        <label>Pseudo<input type="text" required minlength="3" maxlength="20" autocomplete="off"></label>
+        <label>Établissement<select required><option value="">Choisir</option><option>UPPA, campus de Tarbes</option><option>UTTOP (ENIT, IUT)</option><option>ÉSAD Pyrénées</option><option>Écoles de santé (IFMS)</option><option>Lycée (BTS, CPGE)</option><option>CFA / apprentissage</option><option>Autre</option></select></label>
+        <label>E-mail<input type="email" required autocomplete="email"></label>
+        <fieldset><legend>Ce que tu aimes</legend><div class="puces"><label class="puce"><input type="checkbox">Jeux de société</label><label class="puce"><input type="checkbox">Randonnée</label><label class="puce"><input type="checkbox">Escalade</label><label class="puce"><input type="checkbox">Football</label><label class="puce"><input type="checkbox">Musique</label><label class="puce"><input type="checkbox">Cinéma</label><label class="puce"><input type="checkbox">Cuisine</label><label class="puce"><input type="checkbox">Lecture</label><label class="puce"><input type="checkbox">Photo</label><label class="puce"><input type="checkbox">Cafés</label><label class="puce"><input type="checkbox">Révisions</label><label class="puce"><input type="checkbox">Art</label></div></fieldset>
+        <label class="coche"><input type="checkbox" required> J'ai 18 ans ou plus</label>
+        <button class="btn" type="submit">Créer mon compte</button>
+      </form>
+    </section>
+  </main>
+  <footer class="bas">
+    <p>Démo, données fictives · 18 ans et plus</p>
+    <a href="legal.html">Mentions et confidentialité</a>
+  </footer>
+</body>
+</html>

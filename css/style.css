@@ -1,0 +1,92 @@
+/* Lien Étudiants · Tarbes : version basique. HTML et CSS seulement, aucun JavaScript. */
+:root { --texte: #222; --gris: #666; --accent: #0c9fe8; --trait: #7070a4; --police: "Nunito", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 760px; padding: 0 20px; font: 400 1.0625rem/1.6 var(--police); color: var(--texte); background: #fff; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1 { margin-bottom: 20px; font-size: 2.25rem; line-height: 1.15; }
+h2 { margin: 40px 0 12px; font-size: 1.5rem; }
+h3 { font-size: 1.0625rem; }
+main { padding-bottom: 48px; }
+section { padding-top: 32px; }
+
+.haut nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.haut { padding: 20px 0; border-bottom: 1px solid var(--trait); }
+.haut a { text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.haut a:hover { border-bottom-color: var(--trait); }
+.haut a[aria-current="page"] { font-weight: 700; border-bottom-color: var(--accent); }
+
+.btn { display: inline-block; padding: 10px 20px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; font: 700 1rem var(--police); text-decoration: none; cursor: pointer; }
+.btn:hover { background: #C74A08; }
+.lien { color: var(--accent); font-weight: 700; }
+.boutons { display: flex; align-items: center; gap: 20px; margin: 20px 0 28px; }
+.petit { margin-top: 20px; font-size: .9375rem; color: var(--gris); }
+.grande { width: 100%; border-radius: 8px; }
+
+.liste { border-top: 1px solid var(--trait); margin: 16px 0; }
+.ev { display: grid; grid-template-columns: 56px 1fr auto; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--trait); }
+.jour { display: grid; text-align: center; font-size: .8125rem; line-height: 1.2; color: var(--gris); }
+.jour b { font-size: 1.5rem; color: var(--texte); }
+.ev h3 + p { font-size: .9375rem; color: var(--gris); }
+.plein { color: var(--gris); }
+
+.cible { display: block; height: 0; }
+.filtres { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 8px; }
+.filtres a { text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.filtres a:hover { border-bottom-color: var(--trait); }
+.filtrable:not(:has(.cible:target)) .filtres a[href="#f-tout"], .filtrable:has(#f-tout:target) .filtres a[href="#f-tout"] { border-bottom-color: var(--texte); font-weight: 700; }
+.filtrable:has(#f-cafe:target) .item:not(.cat-cafe) { display: none; }
+.filtrable:has(#f-cafe:target) .filtres a[href="#f-cafe"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-nature:target) .item:not(.cat-nature) { display: none; }
+.filtrable:has(#f-nature:target) .filtres a[href="#f-nature"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-culture:target) .item:not(.cat-culture) { display: none; }
+.filtrable:has(#f-culture:target) .filtres a[href="#f-culture"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-sport:target) .item:not(.cat-sport) { display: none; }
+.filtrable:has(#f-sport:target) .filtres a[href="#f-sport"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-study:target) .item:not(.cat-study) { display: none; }
+.filtrable:has(#f-study:target) .filtres a[href="#f-study"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-arriver:target) .item:not(.cat-arriver) { display: none; }
+.filtrable:has(#f-arriver:target) .filtres a[href="#f-arriver"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-bonsplans:target) .item:not(.cat-bonsplans) { display: none; }
+.filtrable:has(#f-bonsplans:target) .filtres a[href="#f-bonsplans"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-etudes:target) .item:not(.cat-etudes) { display: none; }
+.filtrable:has(#f-etudes:target) .filtres a[href="#f-etudes"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-sorties:target) .item:not(.cat-sorties) { display: none; }
+.filtrable:has(#f-sorties:target) .filtres a[href="#f-sorties"] { border-bottom-color: var(--texte); }
+.filtrable:has(#f-pratique:target) .item:not(.cat-pratique) { display: none; }
+.filtrable:has(#f-pratique:target) .filtres a[href="#f-pratique"] { border-bottom-color: var(--texte); }
+
+iframe { display: block; width: 100%; height: 360px; margin: 16px 0; border: 1px solid var(--trait); }
+.lieux li, .sujets li { padding: 12px 0; border-bottom: 1px solid var(--trait); }
+.lieux { border-top: 1px solid var(--trait); }
+.sujets { border-top: 1px solid var(--trait); margin-top: 16px; }
+.lieux p, .sujets p { color: var(--gris); font-size: .9375rem; }
+.sujets summary { margin-top: 6px; color: var(--accent); cursor: pointer; }
+.rep { margin-top: 6px; }
+
+form { display: grid; gap: 16px; }
+label { display: grid; gap: 4px; font-weight: 700; }
+input[type="text"], input[type="email"], select { padding: 10px; border: 1px solid #aaa; border-radius: 6px; font: 400 1rem var(--police); background: #fff; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { padding: 0; margin-bottom: 6px; font-weight: 700; }
+.puces { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.puce { display: flex; align-items: center; gap: 6px; font-weight: 400; }
+.coche { display: flex; align-items: center; gap: 8px; font-weight: 400; }
+input[type="checkbox"] { accent-color: var(--accent); }
+form .btn { justify-self: start; }
+.merci { display: none; }
+.merci p { margin-bottom: 20px; }
+.merci:target { display: block; }
+section:has(.merci:target) form { display: none; }
+
+.valeurs { display: grid; gap: 10px; }
+.valeurs p { color: var(--gris); }
+.gros { font-size: 1.25rem; }
+.bas { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0 32px; border-top: 1px solid var(--trait); font-size: .875rem; color: var(--gris); }
+
+.defile { overflow-x: auto; margin: 12px 0; }
+table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+th, td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--trait); text-align: left; vertical-align: top; }
+th { border-bottom: 2px solid var(--texte); white-space: nowrap; }
